@@ -44,3 +44,4 @@ Use a database system to store note data efficiently.
 
 
 ### Presentation
+![image](https://github.com/David-informatica/DSW-Laboratory-Assignment/assets/115485888/17802845-9a22-4c46-ae53-f7f45109ab42)
